@@ -11,7 +11,6 @@ export async function fetchGitHubData(username) {
 const pages = [
   { url: '', title: 'Home' },
   { url: 'projects/', title: 'Projects' },
-  { url: 'meta/', title: 'Meta' },
   { url: 'contact/', title: 'Contact' },
   { url: 'cv/', title: 'CV' },
   { url: 'https://github.com/adcai1', title: 'GitHub', external: true },
@@ -32,9 +31,15 @@ function normalizePath(path) {
   return value.replace(/\/index\.html$/, '/');
 }
 
+document.querySelectorAll('body > nav[data-site-nav], body > .color-scheme[data-site-theme]').forEach((element) => {
+  element.remove();
+});
+
 const nav = document.createElement('nav');
+nav.dataset.siteNav = '';
 const themeLabel = document.createElement('label');
 themeLabel.className = 'color-scheme';
+themeLabel.dataset.siteTheme = '';
 themeLabel.textContent = 'Theme:';
 
 const themeSelect = document.createElement('select');
