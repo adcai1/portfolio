@@ -18,7 +18,9 @@ export function renderProjects(projects, container) {
     heading.textContent = project.title;
 
     const image = document.createElement('img');
-    image.src = project.image;
+    image.src = project.image?.startsWith('../')
+      ? new URL(project.image, import.meta.url).href
+      : project.image;
     image.alt = project.alt || project.title;
 
     const description = document.createElement('p');
