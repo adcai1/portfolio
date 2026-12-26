@@ -18,13 +18,13 @@
     "link": "https://adcai1.github.io/DSC106-Final-Project/"
   },
   {
-    "title": "Project 3",
-    "category": "Category 3",
-    "year": 2023,
-    "description": "This work demonstrates a thoughtful approach to presenting information in a structured way.",
-    "image": "https://vis-society.github.io/labs/2/images/empty.svg",
-    "alt": "Placeholder for Project 3",
-    "link": "#"
+    "title": "Bikewatching",
+    "category": "Data Visualization",
+    "year": 2026,
+    "description": "An interactive visualization that monitors bike traffic in Boston and compares departures with arrivals across locations.",
+    "image": "https://raw.githubusercontent.com/adcai1/bike_traffic/main/assets/favicon.svg",
+    "alt": "Bikewatching project icon",
+    "link": "https://adcai1.github.io/bike_traffic/"
   },
   {
     "title": "Project 4",
