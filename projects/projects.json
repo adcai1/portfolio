@@ -13,7 +13,7 @@
     "category": "Data Visualization",
     "year": 2026,
     "description": "This project takes cmip6 climate model data and visualizes the trends and projections for global temperature and precipitation.",
-    "image": "../images/exploring-global-climate-trends-and-future-projections.png",
+    "image": "../images/exploring global climate trends.png",
     "alt": "Exploring Global Climate Trends and Future Projections",
     "link": "https://adcai1.github.io/DSC106-Final-Project/"
   },
