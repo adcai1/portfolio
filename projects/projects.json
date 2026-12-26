@@ -25,5 +25,14 @@
     "image": "https://raw.githubusercontent.com/adcai1/bike_traffic/main/assets/favicon.svg",
     "alt": "Bikewatching project icon",
     "link": "https://adcai1.github.io/bike_traffic/"
+  },
+  {
+    "title": "Battery Arbitrage Using Reinforcement Learning",
+    "category": "Reinforcement Learning",
+    "year": 2026,
+    "description": "A CSE 150/250A final project that develops and evaluates reinforcement learning strategies for battery arbitrage, using market data to learn profitable charging and discharging decisions.",
+    "image": "https://opengraph.githubassets.com/1/adcai1/Battery-Arbitrage-Using-Reinforcement-Learning",
+    "alt": "Battery Arbitrage Using Reinforcement Learning GitHub repository",
+    "link": "https://github.com/adcai1/Battery-Arbitrage-Using-Reinforcement-Learning"
   }
 ]
